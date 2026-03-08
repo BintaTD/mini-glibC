@@ -1,0 +1,3 @@
+cat: fichier_inexistant: Aucun fichier ou dossier de ce nom
+cat: fichier_inexi: Aucun fichier ou dossier de ce nom
+mini_cat: errno=2
